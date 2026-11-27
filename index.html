@@ -147,8 +147,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .hero-copy .o{background:linear-gradient(90deg,var(--accent),#ff9a1f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-call{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .trades{display:flex;flex-wrap:wrap;gap:8px}
-.trades span{font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(0,0,0,.04)}
-.trades span.hot{background:var(--pipe-soft);border-color:#a8e6d4;color:#07634f}
+.trades span,.trades a{text-decoration:none;color:inherit;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.trades .hot{background:var(--pipe-soft);border-color:#a8e6d4;color:#07634f}
 .calc{border:0;box-shadow:var(--shadow),0 0 0 1px var(--line);border-radius:20px}
 .result{background:linear-gradient(135deg,#fff0e3,#ffe7f0)}
 section.band.alt{background:linear-gradient(180deg,#fff,#fff7ef)}
@@ -221,7 +221,7 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
           <a class="btn ghost" href="https://calendly.com/gabevaughan2004" target="_blank" rel="noopener">Book a call with Gabe</a>
         </div>
         <div class="trades" aria-label="Trades we work with">
-          <span class="hot">Septic</span><span>Plumbing</span><span>HVAC</span><span>Electrical</span><span>Roofing</span><span>Pest control</span><span>Landscaping</span>
+          <a class="hot" href="/septic/">Septic</a><a href="/plumbing/">Plumbing</a><a href="/hvac/">HVAC</a><span>Electrical</span><span>Roofing</span><span>Pest control</span><span>Landscaping</span>
         </div>
       </div>
 
@@ -397,8 +397,8 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
         <p>Generic answering services don't know a pump-out from a perc test. CallServe is set up for how home-service companies actually take calls.</p>
       </div>
       <div class="does">
-        <div class="card"><h3>Septic companies</h3><p>Quotes pumping, inspections, and real-estate inspections from your price sheet, asks tank size and last pump date, and flags backups as emergencies.</p></div>
-        <div class="card"><h3>Plumbing &amp; HVAC</h3><p>Books service calls and estimates, sorts no-heat and no-AC emergencies from routine work, and sends urgent calls to your cell.</p></div>
+        <a class="card" href="/septic/" style="text-decoration:none"><h3>Septic companies →</h3><p>Quotes pumping, inspections, and real-estate inspections from your price sheet, asks tank size and last pump date, and flags backups as emergencies.</p></a>
+        <a class="card" href="/plumbing/" style="text-decoration:none"><h3>Plumbing &amp; HVAC →</h3><p>Books service calls and estimates, sorts no-heat and no-AC emergencies from routine work, and sends urgent calls to your cell.</p></a>
         <div class="card"><h3>Every other trade</h3><p>Electrical, roofing, pest control, landscaping, garage doors. If customers call you for jobs, it can answer, quote, and book.</p></div>
       </div>
     </div>
@@ -431,7 +431,7 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 CallServe · AI receptionist for septic &amp; trades companies · <a href="mailto:gabe@trycallserve.com">gabe@trycallserve.com</a></span>
+    <span>© 2026 CallServe · <a href="/septic/">Septic</a> · <a href="/plumbing/">Plumbing</a> · <a href="/hvac/">HVAC</a> · <a href="mailto:gabe@trycallserve.com">gabe@trycallserve.com</a></span>
     <span>Demo line: <a href="tel:+15407810135">(540) 781-0135</a></span>
   </div>
 </footer>
