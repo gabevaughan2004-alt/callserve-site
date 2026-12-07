@@ -191,6 +191,15 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
   .nav .btn{display:none}
   section.band{padding-block:56px}
 }
+/* Worth it */
+.vs-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.card.strong{border:2px solid var(--accent)}
+.tagline{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.tagline.muted-tag{color:var(--muted)}
+.worth-note{margin-top:22px;display:flex;flex-direction:column;gap:10px;max-width:760px}
+.worth-note p{font-size:17px}
+.worth-note b{color:var(--ink)}
+@media (max-width:600px){.vs-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -201,7 +210,7 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="CallServe home">
       <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
-      Call<b>Serve</b>
+      <span>Call<b>Serve</b></span>
     </a>
     <div class="nav-cta">
       <a class="nav-phone" href="tel:+15407810135"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(540) 781-0135</a>
@@ -216,7 +225,7 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
       <div class="hero-copy">
         <h1 class="eyebrow">AI receptionist for septic &amp; trades companies</h1>
         <div class="h1">Every missed call is a job for <span class="o">the next guy on Google.</span></div>
-        <p>When you're out on a job, on another line, or done for the day, callers don't leave voicemails. They call someone else. CallServe is an AI receptionist built for septic companies and the trades. It answers the calls you miss, quotes from your prices, and books the job.</p>
+        <p>When you're out on a job, on another line, or done for the day, callers don't leave voicemails. They call someone else. CallServe builds a personalized AI receptionist for septic companies and the trades. It sounds like a real person from your office, quotes from your prices, and books the job instead of losing it.</p>
         <div class="hero-call">
           <a class="btn" href="tel:+15407810135">📞 Call the demo: (540) 781-0135</a>
           <a class="btn ghost" href="https://calendly.com/gabevaughan2004" target="_blank" rel="noopener">Book a call with Gabe</a>
@@ -345,7 +354,7 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
       <div class="head">
         <span class="eyebrow">Why CallServe</span>
         <h2>Built around your company, not a generic bot</h2>
-        <p>Most AI answering tools hand you software and leave you to set it up. We build yours for you, around how your business actually runs.</p>
+        <p>Most AI answering tools are one-size-fits-all: a generic voice, a script you write yourself, and a message at the end. CallServe is a personalized receptionist built for your business alone. It knows your services, your prices, and your towns, it sounds human, and it's built to turn the call into a booked job instead of losing it.</p>
       </div>
       <div class="compare">
         <table>
@@ -359,6 +368,32 @@ ol.steps li{box-shadow:0 6px 20px -12px rgba(27,36,48,.18)}
             <tr><td>Support</td><td class="them">A help center</td><td class="us">A real person who checks your calls every week and you can text anytime</td></tr>
           </tbody>
         </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="worth">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Why not the cheapest option</span>
+        <h2>When every job is worth hundreds, the cheap receptionist costs more</h2>
+        <p>A cheap answering bot is fine for some businesses. It's the wrong place to save money when one lost call is a lost job.</p>
+      </div>
+      <div class="vs-grid">
+        <div class="card">
+          <span class="tagline muted-tag">A sandwich shop</span>
+          <h3>A missed call is a $12 order</h3>
+          <p>If a basic bot fumbles a few calls a week, the shop loses a few sandwiches. The cheapest tool makes sense there.</p>
+        </div>
+        <div class="card strong">
+          <span class="tagline">A septic company</span>
+          <h3>A missed call is a $400+ job</h3>
+          <p>Someone with a backed-up tank calls the next company the second nobody picks up. One fumbled call can cost more than a month of a cheap tool saves you, and an emergency or a drain field can be worth thousands.</p>
+        </div>
+      </div>
+      <div class="worth-note">
+        <p><b>The math is simple:</b> the receptionist that sounds human and books the job pays for itself with a couple of jobs a month. The one that sounds robotic or just takes a message loses those jobs, and that's the expensive option.</p>
+        <p class="muted">CallServe isn't priced like enterprise software. It costs about what a couple of pump-outs bring in each month, against the <span class="loss-inline js-loss">$6,933</span> a month your numbers above say is walking out the door.</p>
       </div>
     </div>
   </section>
